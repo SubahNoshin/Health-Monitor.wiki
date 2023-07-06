@@ -7,6 +7,7 @@
 ## Important links
    - UML Diagram [UML](https://github.com/SubahNoshin/Health-Monitor/blob/main/uml.jpg)
    - UI Mockup [UI Mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/image.png)
+   - StoryBoardSequence [Story_Board](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
 
 ## App_images
    - LoginPage [Login](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn6.png)
@@ -16,5 +17,5 @@
    - Edit_Delete_RecordPage [Edit_DeleteRecord](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn4.png)
    - SplashPage [SplashScreen](https://github.com/SubahNoshin/Health-Monitor/blob/main/splash.jpg)
 
-## StoryBoardSequence [Story_Board](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
+
    
