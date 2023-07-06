@@ -5,5 +5,5 @@
 | Github Profile: https://github.com/SubahNoshin  | Github Profile: https://github.com/fiza028  |
 
 ## Important links
-- UML Diagram
-- UI Mockup
+### - UML Diagram
+### - UI Mockup
