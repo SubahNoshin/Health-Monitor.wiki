@@ -15,7 +15,7 @@ Welcome to Health Monitor Wiki!!
         - Home_mockup [Home_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/home_mockup.jpg)
         - Add_mockup [Add_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/add_mockup.jpg)
         - Edit_mockup [Edit_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/edit_mockup.jpg)
-   - Story Boarding [Story_Board_Sequence](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
+  
 
 ## App_images
    - LoginPage [Login](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn6.png)
