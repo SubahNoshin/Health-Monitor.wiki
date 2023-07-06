@@ -14,4 +14,5 @@
    - HomePage [Home](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn5.png)
    - Add_RecordPage [AddRecord](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn3.png)
    - Edit_Delete_RecordPage [Edit_DeleteRecord](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn4.png)
+   - SplashPage [SplashScreen](https://github.com/SubahNoshin/Health-Monitor/blob/main/splash.jpg)
    
