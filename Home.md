@@ -4,7 +4,16 @@ Welcome to Health Monitor Wiki!!
 | Subah Noshin | Farzana Rahman |
 | ------------- | ------------- |
 | Roll: 1907024  | Roll: 1907028  |
-| Github Profile: https://github.com/SubahNoshin  | Github Profile: https://github.com/fiza028  |
+
+## Work Distribution
+| Subah Noshin | Farzana Rahman |
+| ------------- | ------------- |
+| Splash Screen, take_info, Logout, MainActivity  | Login, Signup, Update, Delete  |
+| Readme  | Wiki  |
+| UI Mockup  | UML, Story Boarding  |
+| Unit Testing  | UI Testing |
+| App Video, Unit Testing Video | UI Testing Video |
+
 
 ## Important links
    - UML Diagram [UML](https://github.com/SubahNoshin/Health-Monitor/blob/main/uml.jpg)
