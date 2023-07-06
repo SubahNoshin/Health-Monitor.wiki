@@ -9,7 +9,7 @@ Welcome to Health Monitor Wiki!!
 ## Important links
    - UML Diagram [UML](https://github.com/SubahNoshin/Health-Monitor/blob/main/uml.jpg)
    - UI Mockup 
-        - ## splash_mockup [Splash_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/splash_mockup.jpg)
+        - ### splash_mockup [Splash_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/splash_mockup.jpg)
    - Story Boarding [Story_Board_Sequence](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
 
 ## App_images
