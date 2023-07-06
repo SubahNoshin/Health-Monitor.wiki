@@ -10,6 +10,11 @@ Welcome to Health Monitor Wiki!!
    - UML Diagram [UML](https://github.com/SubahNoshin/Health-Monitor/blob/main/uml.jpg)
    - UI Mockup 
         - ### splash_mockup [Splash_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/splash_mockup.jpg)
+        - ### Login_mockup [Login_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/login_mockup.jpg)
+        - ### SignUp_mockup [SignUp_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/signup_mockup.jpg)
+        - ### Home_mockup [Home_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/home_mockup.jpg)
+        - ### Add_mockup [Add_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/add_mockup.jpg)
+        - ### Edit_mockup [Edit_mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/edit_mockup.jpg)
    - Story Boarding [Story_Board_Sequence](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
 
 ## App_images
