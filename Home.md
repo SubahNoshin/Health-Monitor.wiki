@@ -7,7 +7,7 @@
 ## Important links
    - UML Diagram [UML](https://github.com/SubahNoshin/Health-Monitor/blob/main/uml.jpg)
    - UI Mockup [UI Mockup](https://github.com/SubahNoshin/Health-Monitor/blob/main/image.png)
-
+   - Story Boarding [Story_Board_Sequence](https://github.com/SubahNoshin/Health-Monitor/blob/main/story_board.png)
 
 ## App_images
    - LoginPage [Login](https://github.com/SubahNoshin/Health-Monitor/blob/main/phn6.png)
